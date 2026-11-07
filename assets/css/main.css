@@ -2699,6 +2699,10 @@ input, select, textarea {
 			margin: 0;
 		}
 
+		.paper-figure .image.fit img {
+			height: auto;
+		}
+
 		.paper-figure-caption {
 			font-size: 0.95em;
 			margin: 0;
